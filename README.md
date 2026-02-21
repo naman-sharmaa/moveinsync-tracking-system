@@ -357,7 +357,7 @@ This project is licensed under the MIT License.
 
 ## 👥 Authors
 
-- **Your Name** - Initial work - [GitHub Profile]
+- **Naman Sharma** - Initial work - [(https://github.com/naman-sharmaa)]
 
 ## 🙏 Acknowledgments
 
@@ -370,7 +370,7 @@ This project is licensed under the MIT License.
 
 For issues and questions:
 - Create an issue in the GitHub repository
-- Email: support@moveinsync.com
+- Email: namansharma2109@gmail.com
 
 ---
 
